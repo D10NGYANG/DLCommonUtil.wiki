@@ -13,7 +13,7 @@ repositories {
 dependencies {
     // 下面的依赖，根据你的项目情况选择其中一个即可。
     // 通用计算工具(跨平台版本)，可以使用最新版本号替换动态版本号+
-    implementation("com.github.D10NGYANG:DLCryptoUtil:+")
+    implementation("com.github.D10NGYANG:DLCommonUtil:+")
     // 通用计算工具(JVM版本)，可以使用最新版本号替换动态版本号+
-    implementation("com.github.D10NGYANG:DLCryptoUtil-jvm:+")
+    implementation("com.github.D10NGYANG:DLCommonUtil-jvm:+")
 }
