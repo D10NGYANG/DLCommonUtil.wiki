@@ -11,9 +11,12 @@ repositories {
 打开工程根目录的`build.gradle.kts`文件，修改`dependencies`信息
 ```kotlin
 dependencies {
-    // 下面的依赖，根据你的项目情况选择其中一个即可。
     // 通用计算工具(跨平台版本)，可以使用最新版本号替换动态版本号+
     implementation("com.github.D10NGYANG:DLCommonUtil:+")
-    // 通用计算工具(JVM版本)，可以使用最新版本号替换动态版本号+
-    implementation("com.github.D10NGYANG:DLCommonUtil-jvm:+")
+    // JSON序列化
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
+    // 协程
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.8.1")
+    // 可选，时间工具，如果使用了LogIt类则需要
+    implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.6.0")
 }
